@@ -154,7 +154,7 @@ export const ru: Content = {
     jobs: [
       {
         company: 'Capital Network',
-        role: 'Frontend-разработчик',
+        role: 'Fullstack-разработчик',
         period: 'Февраль 2026 — настоящее время',
         location: 'Астана',
         current: true,

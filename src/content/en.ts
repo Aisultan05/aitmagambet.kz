@@ -154,7 +154,7 @@ export const en: Content = {
     jobs: [
       {
         company: 'Capital Network',
-        role: 'Frontend Developer',
+        role: 'Fullstack Developer',
         period: 'February 2026 — present',
         location: 'Astana',
         current: true,
